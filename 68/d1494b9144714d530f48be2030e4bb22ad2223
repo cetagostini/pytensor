@@ -1,0 +1,20 @@
+doc/library/scan.rst
+  h_d36ca8649a0e95 16-23
+pytensor/link/mlx/dispatch/scan.py
+  h_d36ca8649a0e95 4,6,37-43,139-163,247,250,252-260
+pytensor/scan/rewriting/db.py
+  h_d36ca8649a0e95 90
+tests/link/mlx/test_scan.py
+  h_d36ca8649a0e95 3,6,14,133-135,142-198,209,265-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "68d1494b9144714d530f48be2030e4bb22ad2223",
+  "prompts": {},
+  "humans": {
+    "h_d36ca8649a0e95": {
+      "author": "Carlos Trujillo <carlangastr@gmail.com>"
+    }
+  }
+}
